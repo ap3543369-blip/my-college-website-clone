@@ -1,0 +1,517 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =========================
+   BASE CSS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8fafc;
+    color:#222;
+    line-height:1.7;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+video{
+    width:100%;
+    display:block;
+    object-fit:cover;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+section{
+    padding:80px 0;
+}
+
+/* =========================
+   BOOTSTRAP FIX
+========================= */
+
+.row{
+    --bs-gutter-x:1.5rem;
+}
+
+.container-fluid{
+    padding-left:0;
+    padding-right:0;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.upperrow{
+    background:#002147;
+    color:#fff;
+}
+
+.firstpart ul{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:12px 20px;
+}
+
+.firstpart li{
+    transition:.3s;
+}
+
+.firstpart li:hover{
+    color:#ffc107;
+    cursor:pointer;
+}
+
+/* =========================
+   SOCIAL SECTION
+========================= */
+
+.social-icons{
+    padding:10px 20px;
+}
+
+.social-circle{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff;
+    color:#002147;
+    transition:.4s;
+}
+
+.social-circle:hover{
+    background:#ffc107;
+    transform:translateY(-4px);
+}
+
+.contact-btn{
+    padding:8px 18px;
+    border-radius:30px;
+    color:#fff;
+    transition:.4s;
+}
+
+.whatsapp{
+    background:#25d366;
+}
+
+.contact{
+    background:#ff9800;
+}
+
+.contact-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.custom-navbar{
+    background:#fff;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    padding:12px 0;
+}
+
+.logo{
+    height:65px;
+}
+
+.naac-logo{
+    height:50px;
+    margin-left:10px;
+}
+
+.nav-link{
+    position:relative;
+    font-weight:500;
+    color:#222 !important;
+    margin:0 8px;
+}
+
+.nav-link:hover{
+    color:#0d6efd !important;
+}
+
+.nav-link::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-4px;
+    width:0;
+    height:2px;
+    background:#0d6efd;
+    transition:.4s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+.admission-btn{
+    border-radius:30px;
+    font-weight:600;
+    padding:10px 24px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+video{
+    height:90vh;
+}
+
+.overlay{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:#fff;
+}
+
+.overlay h2{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.overlay p{
+    font-size:1.2rem;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-tag{
+    background:#eaf3ff;
+    padding:10px 20px;
+    border-radius:30px;
+    display:inline-block;
+}
+
+.about-heading{
+    font-size:2.5rem;
+    font-weight:700;
+}
+
+.about-heading span{
+    color:#0d6efd;
+}
+
+.about-img{
+    border-radius:20px;
+    transition:.5s;
+}
+
+.about-img:hover{
+    transform:scale(1.03);
+}
+
+.stat-box{
+    background:#fff;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.stat-box:hover{
+    transform:translateY(-8px);
+}
+
+.stat-box h3{
+    color:#0d6efd;
+    font-weight:700;
+}
+
+/* =========================
+   COURSE CARDS
+========================= */
+
+.course-card{
+    background:#fff;
+    border-radius:18px;
+    height:100%;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+}
+
+.course-card img{
+    height:220px;
+    width:100%;
+    object-fit:cover;
+    border-radius:18px 18px 0 0;
+}
+
+.course-card .card-body{
+    padding:25px;
+}
+
+.course-card h5{
+    font-weight:700;
+}
+
+/* =========================
+   PLACEMENT SECTION
+========================= */
+
+.placement-section{
+    background:#f1f5f9;
+}
+
+.placement-card{
+    background:#fff;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.placement-card:hover{
+    transform:translateY(-10px);
+}
+
+.placement-card i{
+    font-size:40px;
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.placement-card h3{
+    font-weight:700;
+}
+
+/* =========================
+   ADMISSION BANNER
+========================= */
+
+.admission-banner{
+    background:linear-gradient(135deg,#002147,#0d6efd);
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.logo-img{
+    width:120px;
+    border-radius:50%;
+}
+
+.banner-img{
+    height:100%;
+    object-fit:cover;
+}
+
+.admission-tag{
+    background:#ffc107;
+    color:#000;
+    padding:8px 16px;
+    border-radius:25px;
+    font-weight:600;
+}
+
+/* =========================
+   MANAGEMENT SECTION
+========================= */
+
+.management-card{
+    background:#fff;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.management-card:hover{
+    transform:translateY(-10px);
+}
+
+.img-box img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:20px 20px 0 0;
+}
+
+.management-content{
+    padding:25px;
+    text-align:center;
+}
+
+.designation{
+    color:#0d6efd;
+    font-weight:600;
+}
+
+.social-links i{
+    margin:0 8px;
+    font-size:20px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.social-links i:hover{
+    color:#0d6efd;
+    transform:scale(1.2);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn{
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+/* ===== FOOTER ===== */
+
+footer{
+    background: #0f172a;
+    color: #cbd5e1;
+}
+
+footer h6{
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+footer p,
+footer li,
+footer a{
+    color: #cbd5e1 !important;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.8;
+    transition: 0.3s;
+}
+
+footer ul{
+    padding-left: 18px;
+}
+
+footer a:hover{
+    color: #00e5ff !important;
+}
+
+footer .border-bottom{
+    border-color: rgba(255,255,255,0.15) !important;
+}
+
+footer hr{
+    border-color: rgba(255,255,255,0.15);
+}
+
+footer i{
+    color: #00e5ff;
+}
+
+footer .text-center.p-4{
+    background: #020617 !important;
+    color: #94a3b8;
+}
+
+.imagea{
+    width: 90px;
+    height: auto;
+    margin: 8px 5px 0 0;
+    border-radius: 8px;
+}
+
+/* Social Icons */
+footer .me-4{
+    font-size: 20px;
+    color: #ffffff !important;
+}
+
+footer .me-4:hover{
+    color: #00e5ff !important;
+    transform: translateY(-3px);
+}
+
+/* Mobile */
+@media(max-width:768px){
+    footer{
+        text-align:center;
+    }
+
+    footer ul{
+        list-style:none;
+        padding-left:0;
+    }
+
+    .imagea{
+        width:70px;
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .overlay h2{
+        font-size:2rem;
+    }
+
+    .overlay p{
+        font-size:1rem;
+    }
+
+    .about-heading{
+        font-size:2rem;
+    }
+
+    .firstpart ul{
+        flex-wrap:wrap;
+        gap:10px;
+    }
+
+    .social-icons{
+        justify-content:center !important;
+    }
+}
